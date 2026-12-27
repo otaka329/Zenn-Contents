@@ -8,7 +8,7 @@ published: false
 
 :::message
 本記事は3部構成の最終回です。
-**【準備編】／【当日編】／【参加後編】（本記事）**
+**[【準備編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-01-preparation)／[【当日編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-02-onsite)／【参加後編】（本記事）**
 :::
 
 ## 持ち帰った3つのテーマ
@@ -104,6 +104,6 @@ Bee 以外にも、会期中はセッションや EXPO のあちこちでスワ�
 
 ### この連載
 
-1. 準備編
-2. 当日編
+1. [準備編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-01-preparation)
+2. [当日編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-02-onsite)
 3. 参加後編（本記事）

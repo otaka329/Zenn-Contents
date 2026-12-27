@@ -8,7 +8,7 @@ published: false
 
 :::message
 本記事は3部構成の第1回です。
-**【準備編】（本記事）／【当日編】／【参加後編】**
+**【準備編】（本記事）／[【当日編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-02-onsite)／[【参加後編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-03-after)**
 :::
 
 ## はじめに
@@ -197,5 +197,5 @@ https://www.amazon.co.jp/dp/B0GFT1ZZWZ
 ### この連載
 
 1. 準備編（本記事）
-2. 当日編（近日公開）
-3. 参加後編（近日公開）
+2. [当日編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-02-onsite)
+3. [参加後編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-03-after)

@@ -8,7 +8,7 @@ published: false
 
 :::message
 本記事は3部構成の第2回です。
-**【準備編】／【当日編】（本記事）／【参加後編】**
+**[【準備編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-01-preparation)／【当日編】（本記事）／[【参加後編】](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-03-after)**
 :::
 
 ## 会場は「街ごと」カンファレンス
@@ -226,6 +226,6 @@ gantt
 
 ### この連載
 
-1. 準備編
+1. [準備編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-01-preparation)
 2. 当日編（本記事）
-3. 参加後編（近日公開）
+3. [参加後編](https://zenn.dev/hirokazu_329/articles/aws-reinvent2026-03-after)
