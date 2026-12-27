@@ -96,6 +96,9 @@ AWS re:Invent 2026 の参加者は6万人超。会場は Venetian を中心に�
 
 日中は **EXPO のブースツアー**にも参加。広大な EXPO を効率よく案内してもらえる、ありがたい企画です。巡ったのは **Wiz・PagerDuty・GitLab・TrendAI** の4社。自力で回ると絶対に素通りしていたブースで足が止まりました。
 
+![魔法雑貨店のような作り込みの Wiz ブース「Whimzical Shop」](/images/reinvent2026/20261130_181929.jpg)
+*魔法雑貨店のような作り込みの Wiz ブース「Whimzical Shop」*
+
 ![PagerDuty ブースは SRE エージェント「Paige」一色だった](/images/reinvent2026/20261202_110302.jpg)
 *PagerDuty ブースは SRE エージェント「Paige」一色だった*
 
