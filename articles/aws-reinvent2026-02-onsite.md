@@ -3,7 +3,7 @@ title: "初めての AWS re:Invent 2026 参加記【当日編】— 6万人の�
 emoji: "🎰"
 type: "idea"
 topics: ["aws", "reinvent", "イベントレポート", "ポエム"]
-published: false
+published: true
 ---
 
 :::message
