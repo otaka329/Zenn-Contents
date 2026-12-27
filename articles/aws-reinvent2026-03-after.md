@@ -3,7 +3,7 @@ title: "初めての AWS re:Invent 2026 参加記【参加後編】— 持ち帰
 emoji: "🧳"
 type: "idea"
 topics: ["aws", "reinvent", "イベントレポート", "ポエム"]
-published: false
+published: true
 ---
 
 :::message
