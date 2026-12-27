@@ -104,6 +104,11 @@ AWS re:Invent 2026 の参加者は6万人超。会場は Venetian を中心に�
 ![公式イベントの MTG Night。カンファレンスなのにカードゲームの夜会がある](/images/reinvent2026/20261202_191107.jpg)
 *公式イベントの MTG Night。カンファレンスなのにカードゲームの夜会がある*
 
+ハシゴ先のひとつが、業務でもお世話になっている **Wiz のパーティー**。マスコットと記念の一枚です。こういう場で「いつものベンダーの中の人」と直接話せるのも、現地ならではでした。
+
+![Wiz Party にて、マスコットと記念の一枚](/images/reinvent2026/20261202_210100.jpg)
+*Wiz Party にて、マスコットと記念の一枚*
+
 ## Day 4（木曜）：最終キーノート、Red Team CTF、そして re:Play
 
 最終キーノートは Matt Wood 氏（Chief AI and Technology Officer）の Technology Innovations Keynote。インフラの裏側からエージェント時代の性能の考え方まで、技術者向けの濃い90分です。
