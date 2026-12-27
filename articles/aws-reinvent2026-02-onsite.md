@@ -94,10 +94,16 @@ AWS re:Invent 2026 の参加者は6万人超。会場は Venetian を中心に�
 
 日中は本業ど真ん中のセキュリティセッションを中心に回りました。AI を活用したインシデント対応（SEC335）、そして組織全体のコントロール戦略を扱う2時間ワークショップ（SEC306）。Control Tower・SCP・Security Hub で生成 AI 時代のガードレールを組む内容で、CCoE として持ち帰りたいネタの宝庫でした。
 
-午後はクラスメソッドさん主催の **EXPO ツアー**にも参加。広大な EXPO を「DevOps・セキュリティ」というテーマで効率よく案内してもらえる、ありがたい企画です。自力で回ると絶対に素通りしていたブースで足が止まりました。
+日中は **EXPO のブースツアー**にも参加。広大な EXPO を効率よく案内してもらえる、ありがたい企画です。巡ったのは **Wiz・PagerDuty・GitLab・TrendAI** の4社。自力で回ると絶対に素通りしていたブースで足が止まりました。
 
-![EXPO ツアーで巡ったブース群。AI エージェント系のブースが目立つ](/images/reinvent2026/20261202_153326.jpg)
-*EXPO ツアーで巡ったブース群。AI エージェント系のブースが目立つ*
+![PagerDuty ブースは SRE エージェント「Paige」一色だった](/images/reinvent2026/20261202_110302.jpg)
+*PagerDuty ブースは SRE エージェント「Paige」一色だった*
+
+![GitLab ブース。頭上のリングには「Governed software」の文字](/images/reinvent2026/20261202_112649.jpg)
+*GitLab ブース。頭上のリングには「Governed software」の文字*
+
+![TrendAI ブース。プレゼンを翻訳字幕付きで聴ける仕掛けも](/images/reinvent2026/20261202_113448.jpg)
+*TrendAI ブース。プレゼンを翻訳字幕付きで聴ける仕掛けも*
 
 夜は Caesars Palace で開催されていた Magic: The Gathering Night をのぞいてから、スポンサー企業のパーティーへハシゴ。夜のイベントが毎晩どこかで開かれているのも re:Invent の名物です。
 
